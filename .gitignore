@@ -1,0 +1,189 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Environment Variables & Configuration
+.env
+*.env
+config/.env
+.env.local
+.env.production
+.env.staging
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# AI Models & Data
+data/models/
+data/training/*.db
+data/knowledge/*.db
+data/knowledge/vector_db/
+*.pkl
+*.pickle
+*.model
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Large Model Files
+**/*.safetensors
+**/*pytorch_model.bin
+**/*tf_model.h5
+**/*model.onnx
+
+# Logs & Debug Files
+*.log
+logs/
+debug.log
+error.log
+*.out
+
+# Cache & Temporary Files
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# API Keys & Secrets (double protection)
+*api_key*
+*secret*
+*password*
+*token*
+keys/
+secrets/
+credentials/
+
+# Jupyter Notebooks (checkpoints)
+.ipynb_checkpoints/
+
+# Large Training Data
+training_data/
+datasets/
+corpus/
+*.jsonl
+*.csv
+*.tsv
+large_files/
+
+# Vector Database Files
+chroma_db/
+faiss_index/
+embeddings/
+vectors/
+
+# Web Scraping Cache
+scraped_data/
+.scrapy/
+selenium-debug.log
+ghostdriver.log
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup Files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# ChromeDriver & Selenium
+chromedriver*
+geckodriver*
+selenium-server-standalone*
+
+# Large Media Files
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.pdf
+*.doc
+*.docx
+*.zip
+*.tar.gz
+*.rar
+
+# AI Training Artifacts
+wandb/
+mlruns/
+runs/
+checkpoints/
+experiments/
+
+# Sensitive Data Patterns
+*password*
+*secret*
+*private*
+*confidential*
+user_data/
+personal_info/
+
+# Performance & Profiling
+*.prof
+*.profile
+.profiling/
